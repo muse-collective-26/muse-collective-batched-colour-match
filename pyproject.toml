@@ -1,0 +1,13 @@
+[project]
+name = "muse-collective-color-match"
+description = "Batched, memory-bounded replacement for KJNodes' ColorMatchV2 — processes long video sequences a few frames at a time instead of holding the whole batch (and color_matcher's internal float64 copies of it) in RAM at once. Same color_matcher library and methods under the hood, drop-in compatible with ColorMatchV2's method/strength/multithread behavior."
+version = "1.0.0"
+license = { file = "LICENSE" }
+
+[project.urls]
+Repository = "https://github.com/muse-collective-26/muse-collective-color-match"
+
+[tool.comfy]
+PublisherId = "muse-collective"
+DisplayName = "Muse Color Match (Batched)"
+Icon = ""
